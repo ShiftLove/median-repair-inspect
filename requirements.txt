@@ -1,0 +1,9 @@
+# Host-side requirements (the machine that runs `inspect eval`).
+inspect-ai>=0.3.297
+
+# Only needed for the local sandbox (-T sandbox_type=local), where the hidden
+# tests run on the host instead of in Docker.
+pytest==9.1.1
+
+# To run the real agent mode, also install the package for your model provider,
+# for example: pip install anthropic   or   pip install openai
